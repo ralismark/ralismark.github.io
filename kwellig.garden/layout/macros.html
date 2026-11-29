@@ -210,6 +210,9 @@
 
 	<section style="padding: 0 2rem">
 		<noscript>Sorry! JavaScript is required to load comments</noscript>
-		<script id="webmention-js" type="module" data-url="https://kwellig.garden{{ page.url }}" src="{{ recipe.copy("/assets/webmention.js", "assets/webmention.js").url }}" async></script>
+		<script
+			data-url="https://kwellig.garden{{ page.url }}"
+			src="{{ recipe.copy("/assets/webmention.js", "assets/webmention.js").url }}"
+		></script>
 	</section>
 {%- endmacro -%}

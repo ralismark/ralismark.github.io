@@ -1,7 +1,12 @@
-import { IttyRouter } from "itty-router"
+import { Router, cors } from "itty-router"
 import dovecote from "../dovecote"
 
-const router = IttyRouter()
+const { preflight, corsify } = cors()
+
+const router = Router({
+	before: [preflight],  // add preflight upstream
+	finally: [corsify],   // and corsify downstream
+})
 router
 	// make sure all routes here are in .assets.run_worker_first of
 	// ../wrangler.jsonc

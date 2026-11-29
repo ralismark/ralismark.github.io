@@ -1,9 +1,6 @@
-
-(async function() {
+(async function(scriptTag) {
 	// constants
-	const API_BASE = "/_dovecote?target=";
-
-	const scriptTag = document.getElementById("webmention-js");
+	const API_BASE = scriptTag.getAttribute("data-apibase") ?? "/_dovecote?target=";
 
 	// get url
 	const url = scriptTag.getAttribute("data-url");
@@ -102,4 +99,4 @@
 			id: "comments",
 		}, ...entries,),
 	);
-})();
+})(document.currentScript)

@@ -1,4 +1,4 @@
-import { IttyRouter } from "itty-router"
+import { Router, cors } from "itty-router"
 import { mf2 } from "microformats-parser"
 import { discoverPostType, PostType } from "./post-type-discovery"
 import { Datetime, WebmentionRow } from "./types"
@@ -117,6 +117,10 @@ const CANONICAL_DOMAIN = new Map([
 	["kwellig.garden", "kwellig.garden"],
 	["ralismark.xyz", "kwellig.garden"],
 	["www.ralismark.xyz", "kwellig.garden"],
+
+	// subprojects
+	["taxle.kwellig.garden", "taxle.kwellig.garden"],
+	["arkives.kwellig.garden", "arkives.kwellig.garden"],
 ])
 
 // Get the canonical URL target of a webmention
@@ -326,7 +330,12 @@ function protectFromCancel(ctx: ExecutionContext, p: Promise<Response>): Promise
 	})
 }
 
-const router = IttyRouter({ base: "/_dovecote" })
+const { preflight, corsify } = cors()
+const router = Router({
+	base: "/_dovecote",
+	before: [preflight],  // add preflight upstream
+	finally: [corsify],   // and corsify downstream
+})
 router
 	.post("/", async (request: Request, env: Env, ctx: ExecutionContext) => {
 		let formData: FormData
