@@ -3,9 +3,10 @@ layout: review
 
 title: The Spell Shop
 author: Sarah Beth Durst
-rating: 4
+cover: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1743896214i/195138130.jpg
 
 date: 2026-06-04
+rating: 4
 ---
 
 I found this book off a Reddit recommendation for books like _[The Long Way to a Small, Angry Planet](./the-long-way-to-a-small-angry-planet)_, and yeah.

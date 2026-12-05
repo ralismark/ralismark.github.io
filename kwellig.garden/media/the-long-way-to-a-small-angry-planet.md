@@ -3,9 +3,10 @@ layout: review
 
 title: The Long Way to a Small, Angry Planet
 author: Becky Chambers
-rating: 5
+cover: https://images.squarespace-cdn.com/content/v1/5c61ddd9a09a7e33c794113d/1550365389568-RQL3LEEJMM1QN0MX2ZP1/20150213_long_way_1400.jpg
 
 date: 2026-01-25
+rating: 5
 ---
 
 I heard about this book _years_ ago and only finally read it recently.

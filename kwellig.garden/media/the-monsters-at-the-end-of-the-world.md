@@ -3,9 +3,10 @@ layout: review
 
 title: The Monsters at the End of the World
 author: Rebecca Orwin
-rating: 4
+cover: https://cdn2.penguin.com.au/covers/original/9780241701782.jpg
 
 date: 2026-05-08
+rating: 4
 ---
 
 This review is with the understanding that it's a children's book.

@@ -3,9 +3,10 @@ layout: review
 
 title: Our Wives Under The Sea
 author: Julia Armfield
-rating: 2
+cover: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1722881053i/58659343.jpg
 
 date: 2026-09-02
+rating: 2
 ---
 
 DNF around a third of the way in, then I skimmed through the last few chapters.

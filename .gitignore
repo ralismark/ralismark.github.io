@@ -4,3 +4,5 @@ result
 
 node_modules/
 .wrangler/
+
+*.spl

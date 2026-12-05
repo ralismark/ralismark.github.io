@@ -3,12 +3,15 @@ layout: review
 
 title: Project Hail Mary
 author: Andy Weir
-rating: 3
+cover: https://m.media-amazon.com/images/I/81II81yH0iL._SL1500_.jpg
 
 date: 2026-09-29
+rating: 3
 ---
 
-> I commend your body to the stars
+.. sparkle::
+
+	I commend your body to the stars
 
 It's a fun book, it's a pretty easy read -- I binged the entire 500 pages of my copy in about 4 days.
 I'm a bit of a immense nerd, and I really enjoyed all the science and engineering that Grace does -- he spends a good few chapters just deducing that he's in space and not orbiting the sun!

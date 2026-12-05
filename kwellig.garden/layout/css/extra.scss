@@ -159,6 +159,8 @@ blockquote[admonition] {
 	font-weight: bold;
 	font-style: italic;
 
+	text-align: center;
+
 	&::before, &::after {
 		content: "✨";
 		margin: 0 0.5em;

@@ -1,11 +1,12 @@
 ---
 layout: review
 
-title: To Be Taught, if Fortunate
+title: To Be Taught, If Fortunate
 author: Becky Chambers
-rating: 3
+cover: https://images-na.ssl-images-amazon.com/images/I/81KAJMvXg5L.jpg
 
 date: 2026-03-11
+rating: 2
 ---
 
 In a word, _undercooked_.

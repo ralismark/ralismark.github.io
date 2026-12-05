@@ -3,9 +3,10 @@ layout: review
 
 title: Watership Down
 author: Richard Adams
-rating: 5
+cover: https://m.media-amazon.com/images/I/71wBbHqYvvL._SL1500_.jpg
 
 date: 2026-07-24
+rating: 5
 ---
 
 > _All the world will be your enemy, Prince with a Thousand Enemies, and whenever they catch you, they will kill you._

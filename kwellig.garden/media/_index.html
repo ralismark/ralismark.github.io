@@ -3,6 +3,13 @@ layout: default
 title: Media reviews
 ---
 
+{# Aggregate star counts #}
+{% set ns = namespace(byrating={ 1:0, 2:0, 3:0, 4:0, 5:0 }) %}
+{% for post in site.collections.media %}
+	{% set post = recipe.build(post.meta) %}
+	{% do ns.byrating.__setitem__(post.rating, ns.byrating[post.rating] + 1) %}
+{% endfor %}
+
 <section class="content-width">
 	<p>
 		Book reviews!
@@ -12,11 +19,11 @@ title: Media reviews
 		I try to calibrate my reviews roughly like this:
 	</p>
 	<table>
-		<tr><td>🟡🟡🟡🟡🟡<td>5/5<td>Life changing
-		<tr><td>🟡🟡🟡🟡⚫<td>4/5<td>Enjoyed it
-		<tr><td>🟡🟡🟡⚫⚫<td>3/5<td>Kinda decent
-		<tr><td>🟡🟡⚫⚫⚫<td>2/5<td>Not notable, wouldn't recommend
-		<tr><td>🟡⚫⚫⚫⚫<td>1/5<td>Why did I read this... waste of my time
+		<tr><td>🟡🟡🟡🟡🟡<td>5/5<td>Life changing<td>{{ ns.byrating.5 }} given
+		<tr><td>🟡🟡🟡🟡⚫<td>4/5<td>Enjoyed it<td>{{ ns.byrating.4 }} given
+		<tr><td>🟡🟡🟡⚫⚫<td>3/5<td>Alright, but flawed<td>{{ ns.byrating.3 }} given
+		<tr><td>🟡🟡⚫⚫⚫<td>2/5<td>Not notable, wouldn't recommend<td>{{ ns.byrating.2 }} given
+		<tr><td>🟡⚫⚫⚫⚫<td>1/5<td>I wish I spent the time doing something else<td>{{ ns.byrating.1 }} given
 	</table>
 </section>
 

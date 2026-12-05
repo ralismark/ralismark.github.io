@@ -1,4 +1,5 @@
 local augroup = vim.api.nvim_create_augroup("ralismark.github.io", { clear = true })
+local here = vim.fs.dirname(debug.getinfo(1, "S").source:sub(2))
 
 local function try_require(m)
 	local ok, m = pcall(require, m)
@@ -67,7 +68,7 @@ if ls then
 		t({ "---",
 			"layout: link",
 			"title: ", }), i(1), t({ "",
-			"url: ", }), i(2), t({ "",
+			"href: ", }), i(2), t({ "",
 			"date: " }), f(function() return vim.fn.strftime("%Y-%m-%d") end), t({ "",
 			"tags:",
 			"---",
@@ -80,9 +81,10 @@ if ls then
 			"",
 			"title: ", }), i(1), t({ "",
 			"author: ", }), i(2), t({ "",
-			"rating: ", }), i(3), t({ "",
+			"cover: ", }), i(3), t({ "",
 			"",
 			"date: " }), f(function() return vim.fn.strftime("%Y-%m-%d") end), t({ "",
+			"rating: ", }), i(4), t({ "",
 			"---",
 			"",
 			"" })
@@ -106,3 +108,5 @@ vim.filetype.add {
 		html = "htmldjango",
 	},
 }
+
+vim.opt.spellfile:prepend(here .. "/spellfile.utf-8.add")
