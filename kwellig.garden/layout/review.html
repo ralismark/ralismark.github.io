@@ -7,14 +7,24 @@
 {{ macros.post_nav() }}
 
 <header class="content-width">
+	{% if page.cover %}
+	{% set alt %}Cover of: "{{ page.title }}" by {{ page.author }}{% endset %}
+		<img
+			src="{{ recipe.fetch(page.cover) | step.write_ca(page.cover.split("/")[-1]) }}"
+			title="{{ alt | e }}"
+			alt="{{ alt | e }}"
+			style="width: 20rem"
+		/>
+	{% endif %}
+
 	<dl>
-		<dt>title</dt>
+		<dt>I finished</dt>
 		<dd class="p-name">{{ page.title }}</dd>
 
-		<dt>author</dt>
+		<dt>by</dt>
 		<dd>{{ page.author }}</dd>
 
-		<dt>date finished</dt>
+		<dt>on</dt>
 		<dd>
 			<a class="u-url" href="{{ page.url }}">
 				<time datetime="{{ page.date.strftime("%Y-%m-%d") }}" class="dt-published">
@@ -23,7 +33,7 @@
 			</a>
 		</dd>
 
-		<dt>rating</dt>
+		<dt>and rated it</dt>
 		<dd>
 			{% for i in range(5) -%}
 			{% if i < page.rating %}🟡{% else %}⚫{% endif %}

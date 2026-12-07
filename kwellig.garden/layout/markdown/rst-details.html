@@ -1,3 +1,7 @@
-<details><summary>{{ title }}</summary>
+<details
+	{% for k, v in options.items() %}
+		{{ k }}="{{ v|e }}"
+	{% endfor %}
+><summary>{{ title }}</summary>
 	{{ content }}
 </details>
